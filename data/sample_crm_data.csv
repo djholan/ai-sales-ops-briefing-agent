@@ -1,0 +1,151 @@
+deal_id,deal_name,account_name,rep_name,segment,region,stage,deal_value,created_date,close_date,last_activity_date,stage_entered_date,status,won_date,lost_date,loss_reason
+D-1001,Silverline Media - SMB Opportunity,Silverline Media,Emma Wilson,SMB,Spain,Closed Won,13024,2026-02-03,2026-04-28,2026-04-28,2026-04-28,Won,2026-04-28,,
+D-1002,Northstar Labs - Enterprise Opportunity,Northstar Labs,Sofia Garcia,Enterprise,DACH,Discovery,87811,2026-01-17,2026-03-05,2026-04-01,2026-04-24,Open,,,
+D-1003,Quantum Works - Enterprise Opportunity,Quantum Works,Lucas Meyer,Enterprise,Benelux,Discovery,137787,2026-03-04,2026-06-07,2026-04-26,2026-03-23,Open,,,
+D-1004,Atlas Logistics - Mid-Market Opportunity,Atlas Logistics,Daniel Martinez,Mid-Market,France,Negotiation,39110,2026-04-13,2026-06-15,2026-04-30,2026-04-14,Open,,,
+D-1005,Redwood Systems - Mid-Market Opportunity,Redwood Systems,Emma Wilson,Mid-Market,Benelux,Discovery,77895,2026-01-11,2026-05-04,2026-04-12,2026-05-01,Open,,,
+D-1006,UrbanCloud - Mid-Market Opportunity,UrbanCloud,Emma Wilson,Mid-Market,Benelux,Demo,62837,2026-01-30,2026-05-20,2026-04-18,2026-05-01,Open,,,
+D-1007,Redwood Systems - SMB Opportunity,Redwood Systems,Lucas Meyer,SMB,Spain,Closed Lost,14108,2026-03-05,2026-04-09,2026-04-09,2026-04-09,Lost,,2026-04-09,Competitor
+D-1008,Zenith Health - SMB Opportunity,Zenith Health,Sofia Garcia,SMB,France,Demo,24960,2026-03-28,2026-05-08,2026-04-26,2026-04-07,Open,,,
+D-1009,Atlas Logistics - Mid-Market Opportunity,Atlas Logistics,Daniel Martinez,Mid-Market,Benelux,Closed Won,69866,2026-02-16,2026-04-01,2026-04-01,2026-04-01,Won,2026-04-01,,
+D-1010,Redwood Systems - SMB Opportunity,Redwood Systems,Lucas Meyer,SMB,France,Closed Lost,13773,2026-01-14,2026-04-11,2026-04-11,2026-04-11,Lost,,2026-04-11,Competitor
+D-1011,Iberia Foods - Enterprise Opportunity,Iberia Foods,Lucas Meyer,Enterprise,DACH,Demo,248519,2026-03-05,2026-04-12,2026-04-01,2026-04-02,Open,,,
+D-1012,Nova Retail - Enterprise Opportunity,Nova Retail,Lucas Meyer,Enterprise,Benelux,Demo,232969,2026-02-26,2026-05-03,2026-04-04,2026-04-05,Open,,,
+D-1013,Northstar Labs - SMB Opportunity,Northstar Labs,Daniel Martinez,SMB,Spain,Discovery,10242,2026-04-17,2026-08-02,2026-04-12,2026-04-12,Open,,,
+D-1014,GreenGrid Energy - Mid-Market Opportunity,GreenGrid Energy,Emma Wilson,Mid-Market,Benelux,Closed Won,61256,2026-04-26,2026-05-25,2026-05-25,2026-05-25,Won,2026-05-25,,
+D-1015,Silverline Media - Enterprise Opportunity,Silverline Media,Emma Wilson,Enterprise,France,Discovery,109242,2026-02-12,2026-04-28,2026-04-20,2026-04-04,Open,,,
+D-1016,Orbit AI - SMB Opportunity,Orbit AI,Sofia Garcia,SMB,Benelux,Demo,14779,2026-04-23,2026-08-02,2026-04-27,2026-04-13,Open,,,
+D-1017,Orbit AI - SMB Opportunity,Orbit AI,Camila Torres,SMB,Benelux,Discovery,5018,2026-03-23,2026-05-23,2026-04-13,2026-04-17,Open,,,
+D-1018,Iberia Foods - SMB Opportunity,Iberia Foods,Camila Torres,SMB,UK,Discovery,7580,2026-01-16,2026-05-09,2026-04-02,2026-04-28,Open,,,
+D-1019,BluePeak Software - Enterprise Opportunity,BluePeak Software,Camila Torres,Enterprise,DACH,Closed Lost,123287,2026-02-08,2026-04-18,2026-04-18,2026-04-18,Lost,,2026-04-18,No budget
+D-1020,Mercury Travel - Enterprise Opportunity,Mercury Travel,Emma Wilson,Enterprise,UK,Negotiation,184593,2026-04-01,2026-07-13,2026-04-29,2026-04-21,Open,,,
+D-1021,Iberia Foods - SMB Opportunity,Iberia Foods,Sofia Garcia,SMB,France,Closed Won,24277,2026-03-17,2026-04-01,2026-04-01,2026-04-01,Won,2026-04-01,,
+D-1022,Northstar Labs - Enterprise Opportunity,Northstar Labs,Daniel Martinez,Enterprise,Spain,Demo,97668,2026-01-10,2026-03-13,2026-04-19,2026-03-25,Open,,,
+D-1023,BrightBank - SMB Opportunity,BrightBank,Daniel Martinez,SMB,Benelux,Negotiation,23711,2026-03-20,2026-06-08,2026-04-10,2026-04-24,Open,,,
+D-1024,Northstar Labs - SMB Opportunity,Northstar Labs,Emma Wilson,SMB,DACH,Closed Lost,18879,2026-02-27,2026-03-20,2026-03-20,2026-03-20,Lost,,2026-03-20,Price
+D-1025,Acme Corp - Mid-Market Opportunity,Acme Corp,Sofia Garcia,Mid-Market,France,Demo,41295,2026-01-30,2026-03-15,2026-04-09,2026-04-25,Open,,,
+D-1026,Nova Retail - Mid-Market Opportunity,Nova Retail,Sofia Garcia,Mid-Market,UK,Discovery,54041,2026-04-19,2026-07-18,2026-05-01,2026-04-21,Open,,,
+D-1027,BluePeak Software - Mid-Market Opportunity,BluePeak Software,Lucas Meyer,Mid-Market,DACH,Closed Lost,39008,2026-04-26,2026-06-01,2026-06-01,2026-06-01,Lost,,2026-06-01,No decision
+D-1028,Acme Corp - Mid-Market Opportunity,Acme Corp,Lucas Meyer,Mid-Market,France,Closed Lost,43694,2026-03-01,2026-05-26,2026-05-26,2026-05-26,Lost,,2026-05-26,No decision
+D-1029,BluePeak Software - SMB Opportunity,BluePeak Software,Daniel Martinez,SMB,France,Proposal,6916,2026-03-21,2026-07-13,2026-05-03,2026-05-03,Open,,,
+D-1030,GreenGrid Energy - Mid-Market Opportunity,GreenGrid Energy,Camila Torres,Mid-Market,Benelux,Demo,35317,2026-01-13,2026-04-08,2026-05-02,2026-03-29,Open,,,
+D-1031,Northstar Labs - Enterprise Opportunity,Northstar Labs,Lucas Meyer,Enterprise,UK,Discovery,111427,2026-04-29,2026-07-30,2026-05-01,2026-04-10,Open,,,
+D-1032,Silverline Media - Enterprise Opportunity,Silverline Media,Camila Torres,Enterprise,Benelux,Closed Won,162934,2026-02-08,2026-04-04,2026-04-04,2026-04-04,Won,2026-04-04,,
+D-1033,Iberia Foods - Mid-Market Opportunity,Iberia Foods,Daniel Martinez,Mid-Market,DACH,Discovery,69019,2026-03-29,2026-05-26,2026-05-06,2026-04-07,Open,,,
+D-1034,GreenGrid Energy - Enterprise Opportunity,GreenGrid Energy,Sofia Garcia,Enterprise,Spain,Proposal,220937,2026-02-02,2026-04-27,2026-05-02,2026-04-21,Open,,,
+D-1035,Zenith Health - Mid-Market Opportunity,Zenith Health,Lucas Meyer,Mid-Market,UK,Discovery,79640,2026-03-16,2026-07-04,2026-04-01,2026-04-17,Open,,,
+D-1036,Mercury Travel - Enterprise Opportunity,Mercury Travel,Daniel Martinez,Enterprise,Spain,Closed Won,149328,2026-01-20,2026-02-23,2026-02-23,2026-02-23,Won,2026-02-23,,
+D-1037,Nova Retail - Mid-Market Opportunity,Nova Retail,Daniel Martinez,Mid-Market,Benelux,Closed Won,72029,2026-02-18,2026-04-07,2026-04-07,2026-04-07,Won,2026-04-07,,
+D-1038,UrbanCloud - Mid-Market Opportunity,UrbanCloud,Sofia Garcia,Mid-Market,France,Closed Lost,31048,2026-03-28,2026-04-17,2026-04-17,2026-04-17,Lost,,2026-04-17,Price
+D-1039,Zenith Health - SMB Opportunity,Zenith Health,Daniel Martinez,SMB,France,Discovery,19478,2026-03-17,2026-07-05,2026-04-29,2026-05-02,Open,,,
+D-1040,Mercury Travel - Enterprise Opportunity,Mercury Travel,Camila Torres,Enterprise,UK,Closed Won,89444,2026-04-22,2026-05-25,2026-05-25,2026-05-25,Won,2026-05-25,,
+D-1041,Atlas Logistics - SMB Opportunity,Atlas Logistics,Emma Wilson,SMB,Spain,Closed Lost,16948,2026-04-17,2026-05-28,2026-05-28,2026-05-28,Lost,,2026-05-28,No budget
+D-1042,Silverline Media - SMB Opportunity,Silverline Media,Camila Torres,SMB,France,Demo,18316,2026-03-26,2026-07-19,2026-04-26,2026-04-25,Open,,,
+D-1043,Mercury Travel - Mid-Market Opportunity,Mercury Travel,Daniel Martinez,Mid-Market,Spain,Closed Lost,73271,2026-02-17,2026-04-04,2026-04-04,2026-04-04,Lost,,2026-04-04,Competitor
+D-1044,BluePeak Software - Enterprise Opportunity,BluePeak Software,Lucas Meyer,Enterprise,Spain,Negotiation,90151,2026-04-25,2026-07-14,2026-04-14,2026-04-17,Open,,,
+D-1045,Redwood Systems - SMB Opportunity,Redwood Systems,Sofia Garcia,SMB,UK,Discovery,11328,2026-02-26,2026-04-29,2026-04-19,2026-04-14,Open,,,
+D-1046,Silverline Media - Enterprise Opportunity,Silverline Media,Camila Torres,Enterprise,DACH,Closed Lost,166808,2026-01-09,2026-02-26,2026-02-26,2026-02-26,Lost,,2026-02-26,No budget
+D-1047,GreenGrid Energy - Mid-Market Opportunity,GreenGrid Energy,Sofia Garcia,Mid-Market,Spain,Closed Won,64096,2026-03-02,2026-04-26,2026-04-26,2026-04-26,Won,2026-04-26,,
+D-1048,Atlas Logistics - Enterprise Opportunity,Atlas Logistics,Sofia Garcia,Enterprise,Benelux,Negotiation,180976,2026-03-20,2026-05-03,2026-05-06,2026-04-03,Open,,,
+D-1049,Mercury Travel - Enterprise Opportunity,Mercury Travel,Emma Wilson,Enterprise,UK,Closed Lost,193062,2026-01-14,2026-03-10,2026-03-10,2026-03-10,Lost,,2026-03-10,Price
+D-1050,Quantum Works - Mid-Market Opportunity,Quantum Works,Emma Wilson,Mid-Market,Benelux,Proposal,68705,2026-02-27,2026-04-29,2026-04-01,2026-04-28,Open,,,
+D-1051,Iberia Foods - Mid-Market Opportunity,Iberia Foods,Daniel Martinez,Mid-Market,DACH,Discovery,65338,2026-03-19,2026-05-16,2026-04-17,2026-04-18,Open,,,
+D-1052,Iberia Foods - Mid-Market Opportunity,Iberia Foods,Camila Torres,Mid-Market,Benelux,Demo,67906,2026-02-16,2026-05-06,2026-04-04,2026-04-06,Open,,,
+D-1053,Orbit AI - Enterprise Opportunity,Orbit AI,Sofia Garcia,Enterprise,UK,Closed Won,154392,2026-03-12,2026-05-08,2026-05-08,2026-05-08,Won,2026-05-08,,
+D-1054,Northstar Labs - SMB Opportunity,Northstar Labs,Daniel Martinez,SMB,France,Negotiation,11525,2026-01-24,2026-02-16,2026-05-02,2026-04-07,Open,,,
+D-1055,Atlas Logistics - Enterprise Opportunity,Atlas Logistics,Daniel Martinez,Enterprise,Benelux,Discovery,180657,2026-03-10,2026-05-20,2026-04-30,2026-04-09,Open,,,
+D-1056,Iberia Foods - SMB Opportunity,Iberia Foods,Lucas Meyer,SMB,Benelux,Closed Lost,6645,2026-03-18,2026-04-17,2026-04-17,2026-04-17,Lost,,2026-04-17,No decision
+D-1057,BluePeak Software - Mid-Market Opportunity,BluePeak Software,Camila Torres,Mid-Market,Benelux,Closed Lost,64023,2026-02-15,2026-05-05,2026-05-05,2026-05-05,Lost,,2026-05-05,No decision
+D-1058,Redwood Systems - Enterprise Opportunity,Redwood Systems,Daniel Martinez,Enterprise,DACH,Closed Won,204433,2026-03-04,2026-04-23,2026-04-23,2026-04-23,Won,2026-04-23,,
+D-1059,Orbit AI - Enterprise Opportunity,Orbit AI,Daniel Martinez,Enterprise,DACH,Closed Won,151984,2026-03-03,2026-04-17,2026-04-17,2026-04-17,Won,2026-04-17,,
+D-1060,Nova Retail - Mid-Market Opportunity,Nova Retail,Camila Torres,Mid-Market,France,Demo,30280,2026-01-23,2026-03-03,2026-04-23,2026-05-02,Open,,,
+D-1061,Atlas Logistics - Mid-Market Opportunity,Atlas Logistics,Camila Torres,Mid-Market,France,Negotiation,55534,2026-02-28,2026-03-27,2026-04-12,2026-03-30,Open,,,
+D-1062,Quantum Works - SMB Opportunity,Quantum Works,Lucas Meyer,SMB,Benelux,Negotiation,20629,2026-01-06,2026-03-12,2026-04-10,2026-04-02,Open,,,
+D-1063,Quantum Works - Enterprise Opportunity,Quantum Works,Camila Torres,Enterprise,Benelux,Negotiation,137812,2026-03-09,2026-04-26,2026-05-05,2026-04-12,Open,,,
+D-1064,Zenith Health - Enterprise Opportunity,Zenith Health,Daniel Martinez,Enterprise,DACH,Negotiation,202523,2026-01-22,2026-05-01,2026-05-05,2026-05-01,Open,,,
+D-1065,Silverline Media - Mid-Market Opportunity,Silverline Media,Lucas Meyer,Mid-Market,UK,Demo,36909,2026-01-12,2026-03-06,2026-04-07,2026-04-16,Open,,,
+D-1066,Zenith Health - Mid-Market Opportunity,Zenith Health,Lucas Meyer,Mid-Market,France,Discovery,41532,2026-04-22,2026-05-22,2026-04-14,2026-04-22,Open,,,
+D-1067,Silverline Media - SMB Opportunity,Silverline Media,Sofia Garcia,SMB,Spain,Closed Won,13102,2026-01-31,2026-03-17,2026-03-17,2026-03-17,Won,2026-03-17,,
+D-1068,BluePeak Software - Mid-Market Opportunity,BluePeak Software,Camila Torres,Mid-Market,Spain,Proposal,39284,2026-03-06,2026-06-23,2026-04-26,2026-03-29,Open,,,
+D-1069,GreenGrid Energy - Enterprise Opportunity,GreenGrid Energy,Daniel Martinez,Enterprise,Spain,Proposal,161536,2026-01-19,2026-04-23,2026-04-12,2026-04-11,Open,,,
+D-1070,Quantum Works - SMB Opportunity,Quantum Works,Camila Torres,SMB,Spain,Closed Won,12957,2026-01-19,2026-02-18,2026-02-18,2026-02-18,Won,2026-02-18,,
+D-1071,Orbit AI - Enterprise Opportunity,Orbit AI,Emma Wilson,Enterprise,Spain,Proposal,219655,2026-03-01,2026-06-13,2026-05-06,2026-04-10,Open,,,
+D-1072,Redwood Systems - Mid-Market Opportunity,Redwood Systems,Lucas Meyer,Mid-Market,Spain,Closed Won,48736,2026-03-28,2026-06-06,2026-06-06,2026-06-06,Won,2026-06-06,,
+D-1073,BluePeak Software - Enterprise Opportunity,BluePeak Software,Emma Wilson,Enterprise,Benelux,Closed Won,241457,2026-04-19,2026-07-02,2026-07-02,2026-07-02,Won,2026-07-02,,
+D-1074,Atlas Logistics - Enterprise Opportunity,Atlas Logistics,Emma Wilson,Enterprise,Benelux,Closed Lost,164490,2026-04-25,2026-05-21,2026-05-21,2026-05-21,Lost,,2026-05-21,Competitor
+D-1075,Mercury Travel - Mid-Market Opportunity,Mercury Travel,Lucas Meyer,Mid-Market,UK,Discovery,62345,2026-03-25,2026-07-08,2026-04-05,2026-04-16,Open,,,
+D-1076,BluePeak Software - Mid-Market Opportunity,BluePeak Software,Emma Wilson,Mid-Market,UK,Proposal,77286,2026-02-08,2026-04-12,2026-04-01,2026-05-06,Open,,,
+D-1077,UrbanCloud - SMB Opportunity,UrbanCloud,Daniel Martinez,SMB,Spain,Closed Won,18317,2026-03-09,2026-05-23,2026-05-23,2026-05-23,Won,2026-05-23,,
+D-1078,Silverline Media - Enterprise Opportunity,Silverline Media,Lucas Meyer,Enterprise,DACH,Demo,84520,2026-01-17,2026-03-15,2026-04-17,2026-03-25,Open,,,
+D-1079,GreenGrid Energy - Mid-Market Opportunity,GreenGrid Energy,Camila Torres,Mid-Market,DACH,Closed Lost,59794,2026-02-19,2026-05-15,2026-05-15,2026-05-15,Lost,,2026-05-15,Competitor
+D-1080,Zenith Health - Enterprise Opportunity,Zenith Health,Emma Wilson,Enterprise,DACH,Demo,160379,2026-02-07,2026-03-28,2026-04-16,2026-04-29,Open,,,
+D-1081,Quantum Works - Enterprise Opportunity,Quantum Works,Daniel Martinez,Enterprise,UK,Proposal,136723,2026-04-10,2026-06-30,2026-04-30,2026-04-24,Open,,,
+D-1082,Nova Retail - SMB Opportunity,Nova Retail,Daniel Martinez,SMB,France,Proposal,14904,2026-01-07,2026-04-27,2026-05-04,2026-05-03,Open,,,
+D-1083,UrbanCloud - Mid-Market Opportunity,UrbanCloud,Lucas Meyer,Mid-Market,UK,Negotiation,31723,2026-04-27,2026-05-18,2026-04-06,2026-04-08,Open,,,
+D-1084,Zenith Health - SMB Opportunity,Zenith Health,Emma Wilson,SMB,Spain,Discovery,20654,2026-01-20,2026-02-17,2026-05-03,2026-04-27,Open,,,
+D-1085,BluePeak Software - Enterprise Opportunity,BluePeak Software,Sofia Garcia,Enterprise,France,Closed Won,145061,2026-01-21,2026-03-05,2026-03-05,2026-03-05,Won,2026-03-05,,
+D-1086,Orbit AI - Enterprise Opportunity,Orbit AI,Lucas Meyer,Enterprise,DACH,Closed Lost,196056,2026-02-13,2026-04-08,2026-04-08,2026-04-08,Lost,,2026-04-08,Poor fit
+D-1087,GreenGrid Energy - SMB Opportunity,GreenGrid Energy,Sofia Garcia,SMB,Benelux,Discovery,11808,2026-03-27,2026-05-13,2026-04-26,2026-04-21,Open,,,
+D-1088,BluePeak Software - Enterprise Opportunity,BluePeak Software,Daniel Martinez,Enterprise,Spain,Closed Won,80701,2026-02-27,2026-05-13,2026-05-13,2026-05-13,Won,2026-05-13,,
+D-1089,Nova Retail - SMB Opportunity,Nova Retail,Emma Wilson,SMB,UK,Demo,14264,2026-04-05,2026-06-22,2026-04-20,2026-03-27,Open,,,
+D-1090,GreenGrid Energy - Enterprise Opportunity,GreenGrid Energy,Lucas Meyer,Enterprise,UK,Closed Won,110087,2026-03-16,2026-05-04,2026-05-04,2026-05-04,Won,2026-05-04,,
+D-1091,Redwood Systems - SMB Opportunity,Redwood Systems,Sofia Garcia,SMB,Spain,Closed Won,10436,2026-04-17,2026-07-13,2026-07-13,2026-07-13,Won,2026-07-13,,
+D-1092,Mercury Travel - Mid-Market Opportunity,Mercury Travel,Sofia Garcia,Mid-Market,DACH,Closed Won,55716,2026-04-04,2026-05-23,2026-05-23,2026-05-23,Won,2026-05-23,,
+D-1093,UrbanCloud - Enterprise Opportunity,UrbanCloud,Lucas Meyer,Enterprise,DACH,Closed Lost,101087,2026-03-23,2026-05-18,2026-05-18,2026-05-18,Lost,,2026-05-18,Poor fit
+D-1094,Nova Retail - SMB Opportunity,Nova Retail,Daniel Martinez,SMB,Spain,Closed Lost,23848,2026-03-22,2026-05-10,2026-05-10,2026-05-10,Lost,,2026-05-10,Poor fit
+D-1095,Acme Corp - SMB Opportunity,Acme Corp,Camila Torres,SMB,DACH,Closed Lost,19490,2026-02-10,2026-04-21,2026-04-21,2026-04-21,Lost,,2026-04-21,No decision
+D-1096,Northstar Labs - Mid-Market Opportunity,Northstar Labs,Lucas Meyer,Mid-Market,France,Demo,46843,2026-02-16,2026-06-01,2026-04-15,2026-04-10,Open,,,
+D-1097,Quantum Works - Mid-Market Opportunity,Quantum Works,Lucas Meyer,Mid-Market,France,Discovery,78317,2026-04-13,2026-07-12,2026-04-16,2026-04-20,Open,,,
+D-1098,Zenith Health - SMB Opportunity,Zenith Health,Camila Torres,SMB,DACH,Discovery,5037,2026-03-31,2026-06-28,2026-04-24,2026-04-03,Open,,,
+D-1099,Zenith Health - Enterprise Opportunity,Zenith Health,Lucas Meyer,Enterprise,DACH,Proposal,93529,2026-02-01,2026-03-27,2026-04-08,2026-03-23,Open,,,
+D-1100,BrightBank - SMB Opportunity,BrightBank,Camila Torres,SMB,Spain,Discovery,12841,2026-04-06,2026-05-16,2026-04-01,2026-04-10,Open,,,
+D-1101,Northstar Labs - SMB Opportunity,Northstar Labs,Lucas Meyer,SMB,Spain,Proposal,8849,2026-03-29,2026-05-07,2026-04-04,2026-03-22,Open,,,
+D-1102,Nova Retail - Mid-Market Opportunity,Nova Retail,Lucas Meyer,Mid-Market,DACH,Demo,40973,2026-03-05,2026-06-03,2026-04-04,2026-04-28,Open,,,
+D-1103,Redwood Systems - SMB Opportunity,Redwood Systems,Lucas Meyer,SMB,France,Discovery,16137,2026-04-16,2026-07-09,2026-04-18,2026-04-17,Open,,,
+D-1104,Redwood Systems - Enterprise Opportunity,Redwood Systems,Lucas Meyer,Enterprise,Benelux,Proposal,118953,2026-03-04,2026-05-31,2026-04-01,2026-04-02,Open,,,
+D-1105,Atlas Logistics - Mid-Market Opportunity,Atlas Logistics,Daniel Martinez,Mid-Market,France,Negotiation,70711,2026-02-05,2026-05-09,2026-05-04,2026-04-16,Open,,,
+D-1106,Quantum Works - Mid-Market Opportunity,Quantum Works,Lucas Meyer,Mid-Market,DACH,Closed Lost,68495,2026-04-17,2026-07-04,2026-07-04,2026-07-04,Lost,,2026-07-04,Price
+D-1107,BluePeak Software - Enterprise Opportunity,BluePeak Software,Emma Wilson,Enterprise,Benelux,Negotiation,106309,2026-04-27,2026-07-12,2026-05-06,2026-04-27,Open,,,
+D-1108,Atlas Logistics - Enterprise Opportunity,Atlas Logistics,Sofia Garcia,Enterprise,UK,Negotiation,203074,2026-04-16,2026-06-08,2026-05-01,2026-04-15,Open,,,
+D-1109,Redwood Systems - Enterprise Opportunity,Redwood Systems,Lucas Meyer,Enterprise,Benelux,Closed Lost,163010,2026-03-27,2026-06-12,2026-06-12,2026-06-12,Lost,,2026-06-12,Poor fit
+D-1110,Acme Corp - Enterprise Opportunity,Acme Corp,Daniel Martinez,Enterprise,Spain,Closed Lost,245455,2026-04-03,2026-04-29,2026-04-29,2026-04-29,Lost,,2026-04-29,No decision
+D-1111,Northstar Labs - Enterprise Opportunity,Northstar Labs,Lucas Meyer,Enterprise,Spain,Closed Lost,123611,2026-04-04,2026-04-24,2026-04-24,2026-04-24,Lost,,2026-04-24,Competitor
+D-1112,Orbit AI - SMB Opportunity,Orbit AI,Emma Wilson,SMB,France,Negotiation,17282,2026-03-02,2026-04-09,2026-04-25,2026-04-26,Open,,,
+D-1113,BluePeak Software - SMB Opportunity,BluePeak Software,Lucas Meyer,SMB,Benelux,Negotiation,12891,2026-03-10,2026-06-12,2026-04-20,2026-04-07,Open,,,
+D-1114,Nova Retail - Enterprise Opportunity,Nova Retail,Lucas Meyer,Enterprise,Spain,Negotiation,155400,2026-04-02,2026-06-30,2026-04-14,2026-03-30,Open,,,
+D-1115,Nova Retail - Enterprise Opportunity,Nova Retail,Emma Wilson,Enterprise,DACH,Negotiation,199756,2026-04-24,2026-06-21,2026-04-06,2026-04-30,Open,,,
+D-1116,Iberia Foods - Mid-Market Opportunity,Iberia Foods,Emma Wilson,Mid-Market,Benelux,Negotiation,62670,2026-02-12,2026-06-01,2026-04-19,2026-05-06,Open,,,
+D-1117,GreenGrid Energy - Enterprise Opportunity,GreenGrid Energy,Camila Torres,Enterprise,Spain,Closed Won,210214,2026-04-22,2026-06-05,2026-06-05,2026-06-05,Won,2026-06-05,,
+D-1118,GreenGrid Energy - Mid-Market Opportunity,GreenGrid Energy,Daniel Martinez,Mid-Market,UK,Closed Won,65690,2026-02-07,2026-03-11,2026-03-11,2026-03-11,Won,2026-03-11,,
+D-1119,Silverline Media - SMB Opportunity,Silverline Media,Emma Wilson,SMB,Spain,Demo,19444,2026-01-10,2026-04-14,2026-05-01,2026-04-18,Open,,,
+D-1120,Zenith Health - Enterprise Opportunity,Zenith Health,Daniel Martinez,Enterprise,DACH,Proposal,132637,2026-01-22,2026-05-22,2026-04-03,2026-04-04,Open,,,
+D-1121,Mercury Travel - Mid-Market Opportunity,Mercury Travel,Emma Wilson,Mid-Market,UK,Closed Won,79046,2026-03-08,2026-05-05,2026-05-05,2026-05-05,Won,2026-05-05,,
+D-1122,Orbit AI - SMB Opportunity,Orbit AI,Sofia Garcia,SMB,DACH,Closed Lost,9612,2026-04-12,2026-06-16,2026-06-16,2026-06-16,Lost,,2026-06-16,Poor fit
+D-1123,Zenith Health - SMB Opportunity,Zenith Health,Sofia Garcia,SMB,DACH,Proposal,13665,2026-03-15,2026-04-19,2026-04-12,2026-03-27,Open,,,
+D-1124,Zenith Health - SMB Opportunity,Zenith Health,Lucas Meyer,SMB,UK,Demo,5820,2026-03-26,2026-06-25,2026-05-02,2026-03-27,Open,,,
+D-1125,Redwood Systems - Mid-Market Opportunity,Redwood Systems,Lucas Meyer,Mid-Market,France,Closed Lost,32646,2026-01-23,2026-03-17,2026-03-17,2026-03-17,Lost,,2026-03-17,No decision
+D-1126,Northstar Labs - SMB Opportunity,Northstar Labs,Camila Torres,SMB,UK,Negotiation,9445,2026-02-24,2026-05-13,2026-04-27,2026-04-10,Open,,,
+D-1127,Silverline Media - SMB Opportunity,Silverline Media,Camila Torres,SMB,DACH,Closed Won,18373,2026-02-10,2026-03-24,2026-03-24,2026-03-24,Won,2026-03-24,,
+D-1128,BrightBank - Mid-Market Opportunity,BrightBank,Emma Wilson,Mid-Market,UK,Proposal,31511,2026-04-03,2026-06-09,2026-05-03,2026-04-11,Open,,,
+D-1129,Nova Retail - SMB Opportunity,Nova Retail,Lucas Meyer,SMB,Spain,Closed Won,8003,2026-03-31,2026-04-17,2026-04-17,2026-04-17,Won,2026-04-17,,
+D-1130,Acme Corp - Mid-Market Opportunity,Acme Corp,Daniel Martinez,Mid-Market,UK,Demo,76575,2026-03-19,2026-05-04,2026-04-23,2026-04-22,Open,,,
+D-1131,Zenith Health - SMB Opportunity,Zenith Health,Sofia Garcia,SMB,Benelux,Closed Lost,14085,2026-04-25,2026-07-18,2026-07-18,2026-07-18,Lost,,2026-07-18,Competitor
+D-1132,Orbit AI - SMB Opportunity,Orbit AI,Sofia Garcia,SMB,Spain,Closed Won,9318,2026-01-07,2026-02-21,2026-02-21,2026-02-21,Won,2026-02-21,,
+D-1133,GreenGrid Energy - Mid-Market Opportunity,GreenGrid Energy,Daniel Martinez,Mid-Market,Spain,Closed Won,42391,2026-01-12,2026-04-04,2026-04-04,2026-04-04,Won,2026-04-04,,
+D-1134,Northstar Labs - Enterprise Opportunity,Northstar Labs,Lucas Meyer,Enterprise,Spain,Discovery,197512,2026-04-15,2026-06-20,2026-04-08,2026-04-04,Open,,,
+D-1135,Iberia Foods - Enterprise Opportunity,Iberia Foods,Camila Torres,Enterprise,Spain,Closed Lost,159070,2026-03-05,2026-03-27,2026-03-27,2026-03-27,Lost,,2026-03-27,No decision
+D-1136,Redwood Systems - Mid-Market Opportunity,Redwood Systems,Sofia Garcia,Mid-Market,DACH,Discovery,57130,2026-04-07,2026-06-22,2026-04-16,2026-03-29,Open,,,
+D-1137,BluePeak Software - SMB Opportunity,BluePeak Software,Emma Wilson,SMB,UK,Proposal,24181,2026-03-17,2026-07-06,2026-04-07,2026-04-04,Open,,,
+D-1138,GreenGrid Energy - Mid-Market Opportunity,GreenGrid Energy,Sofia Garcia,Mid-Market,Spain,Demo,67907,2026-03-30,2026-07-26,2026-04-09,2026-04-08,Open,,,
+D-1139,Mercury Travel - SMB Opportunity,Mercury Travel,Emma Wilson,SMB,DACH,Closed Won,19860,2026-02-26,2026-04-22,2026-04-22,2026-04-22,Won,2026-04-22,,
+D-1140,Atlas Logistics - Mid-Market Opportunity,Atlas Logistics,Emma Wilson,Mid-Market,France,Discovery,35003,2026-04-03,2026-06-22,2026-05-01,2026-04-09,Open,,,
+D-1141,Northstar Labs - Enterprise Opportunity,Northstar Labs,Daniel Martinez,Enterprise,France,Closed Lost,225849,2026-01-13,2026-04-09,2026-04-09,2026-04-09,Lost,,2026-04-09,Competitor
+D-1142,Silverline Media - SMB Opportunity,Silverline Media,Emma Wilson,SMB,DACH,Proposal,18858,2026-04-27,2026-08-17,2026-04-17,2026-04-14,Open,,,
+D-1143,Northstar Labs - Enterprise Opportunity,Northstar Labs,Daniel Martinez,Enterprise,Benelux,Discovery,120561,2026-03-31,2026-06-20,2026-04-14,2026-04-01,Open,,,
+D-1144,Zenith Health - SMB Opportunity,Zenith Health,Camila Torres,SMB,France,Closed Lost,12410,2026-04-19,2026-07-14,2026-07-14,2026-07-14,Lost,,2026-07-14,Price
+D-1145,GreenGrid Energy - Enterprise Opportunity,GreenGrid Energy,Sofia Garcia,Enterprise,France,Closed Won,127294,2026-02-09,2026-04-08,2026-04-08,2026-04-08,Won,2026-04-08,,
+D-1146,Zenith Health - SMB Opportunity,Zenith Health,Daniel Martinez,SMB,UK,Discovery,23557,2026-03-31,2026-06-10,2026-05-01,2026-04-03,Open,,,
+D-1147,Iberia Foods - Mid-Market Opportunity,Iberia Foods,Lucas Meyer,Mid-Market,DACH,Proposal,47340,2026-01-26,2026-04-03,2026-05-01,2026-05-03,Open,,,
+D-1148,BluePeak Software - SMB Opportunity,BluePeak Software,Sofia Garcia,SMB,Benelux,Closed Won,7673,2026-02-09,2026-04-27,2026-04-27,2026-04-27,Won,2026-04-27,,
+D-1149,GreenGrid Energy - Mid-Market Opportunity,GreenGrid Energy,Emma Wilson,Mid-Market,DACH,Negotiation,39127,2026-04-12,2026-07-06,2026-04-29,2026-04-18,Open,,,
+D-1150,Silverline Media - Enterprise Opportunity,Silverline Media,Lucas Meyer,Enterprise,Benelux,Negotiation,218132,2026-04-01,2026-05-30,2026-05-03,2026-05-06,Open,,,
